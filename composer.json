@@ -16,7 +16,7 @@
         "composer-plugin-api": "^2.0"
     },
     "require-dev": {
-        "composer/composer": "^2.11.3",
+        "composer/composer": "^2.11.4",
         "phpstan/phpstan": "^2.4.0",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
         "phpstan/phpstan-phpunit": "^2.1.10",
